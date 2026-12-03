@@ -1,20 +1,21 @@
-# Hey there! I'm Shaan G. Teli
+# Hey there! I'm Shaan G. Teli 👋
 
 ### Full-Stack Web Developer | Third-Year IT Engineering Student
 
-I'm a passionate Information Technology engineering student interested in building modern, responsive, and user-friendly web applications.
+I'm an Information Technology engineering student passionate about building modern, responsive, and user-friendly web applications.
 
-I enjoy developing creative frontend interfaces and building backend systems. I'm continuously learning new technologies and improving my development skills.
+I enjoy developing interactive frontend experiences, building backend systems, and exploring technologies that solve real-world problems. I'm continuously learning, experimenting, and improving my development skills through practical projects.
 
-- Pursuing B.E. in Information Technology
-- Interested in Full-Stack Web Development
-- Passionate about Frontend Development and UI Design
-- Exploring Cybersecurity
-- Building practical projects and learning through development
+- 🎓 Pursuing B.E. in Information Technology
+- 💻 Interested in Full-Stack Web Development
+- 🎨 Passionate about Frontend Development and UI Design
+- 🔐 Exploring Cybersecurity
+- 🤖 Interested in AI-powered applications
+- 🚀 Building practical projects and learning through development
 
 ---
 
-## Tech Stack & Tools
+## 🛠️ Tech Stack & Tools
 
 ### Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -39,25 +40,29 @@ I enjoy developing creative frontend interfaces and building backend systems. I'
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 1. AuraMart – Full-Stack E-Commerce Application
 
-A full-stack e-commerce application designed to provide a modern online shopping experience.
+A full-stack e-commerce application built to provide a modern online shopping experience with customer and admin functionalities.
 
 **Technologies:** React.js, Node.js, Express.js, MongoDB
 
 **Key Features:**
-- User Authentication using JWT
-- Secure authentication and protected routes
-- REST API integration
-- MongoDB database integration
-- Admin Dashboard
-- Cash on Delivery (COD) payment flow
-- Order Tracking
-- Responsive user interface
+- User Registration and Login using JWT Authentication
+- Protected Routes and User Authentication
+- Product Listing and Shopping Cart
+- Add to Cart and Quantity Management
+- Checkout with Customer Name, Address, and Contact Details
+- Cash on Delivery (COD) Order Placement
+- Order History and Order Tracking
+- Customer Order Cancellation
+- Stock Management and Automatic Stock Updates
+- Admin Dashboard and Order Status Management
+- REST API Integration
+- Responsive User Interface
 
-🔗 [Live Demo](https://auramart-nine.vercel.app/) | [Frontend Repository](https://github.com/codehub-eeb/AURAMART) | [Backend Repository](https://github.com/codehub-eeb/auramart-backend)
+🔗 [Live Demo](https://auramart-nine.vercel.app/) | [Frontend Repository](https://github.com/codehub-eeb/auramart-frontend) | [Backend Repository](https://github.com/codehub-eeb/auramart-backend)
 
 ---
 
@@ -71,12 +76,12 @@ Intellecta is an AI-powered study assistant designed to make learning easier and
 - Normal Mode for general AI conversations and assistance
 - Study Mode for exam-oriented answers
 - Generates answers in 2, 5, 7, and 10-mark formats
-- PDF and image uploads for AI-powered content analysis
-- Multi-file upload and analysis
-- Gemini multimodal AI integration
-- Quick prompts for faster interactions
-- Chat History to access previous conversations
-- Interactive and user-friendly interface
+- PDF and Image Uploads for AI-powered Content Analysis
+- Multi-file Upload and Analysis
+- Gemini Multimodal AI Integration
+- Quick Prompts for Faster Interactions
+- Chat History to Access Previous Conversations
+- Interactive and User-friendly Interface
 
 🔗 [Live Demo](https://intellecta-ai-study-assistant.streamlit.app/Z) | [Source Code](https://github.com/codehub-eeb/INTELLECTA)
 
@@ -84,34 +89,32 @@ Intellecta is an AI-powered study assistant designed to make learning easier and
 
 ### 3. Personal Portfolio Website
 
-A personal portfolio showcasing my technical skills, projects, education, and developer journey.
+A personal portfolio website showcasing my technical skills, projects, education, and developer journey.
 
 **Technologies:** React.js, Vite, CSS
 
 **Key Features:**
-- Modern and responsive UI
-- Animated sections and interactive elements
-- Projects and skills showcase
-- Education and certifications
-- Resume download
-- Contact section
+- Modern and Responsive UI
+- Animated Sections and Interactive Elements
+- Projects and Skills Showcase
+- Education and Certifications
+- Resume Download
+- Contact Section
 
 🔗 [Live Portfolio](https://shaan-portfolio-rosy.vercel.app/) | [Source Code](https://github.com/codehub-eeb/shaan-portfolio)
 
 ---
 
-## Connect With Me
+## 🤝 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shaan-teli-8419a2328)
-
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/codehub-eeb)
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel)](https://shaan-portfolio-rosy.vercel.app/)
 
-📧 Email: shaanteli12@gmail.com
+📧 **Email:** shaanteli12@gmail.com
 
 ---
 
-### "Learning, Building, and Growing Every Day."
+### 💡 "Learning, Building, and Growing Every Day."
 
 Thanks for visiting my profile! 😊
